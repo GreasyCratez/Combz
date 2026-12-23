@@ -1,0 +1,47 @@
+{
+  "name": "Combz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.2.1",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Cmbz",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "COMBZ",
+  "knobs": [
+    {
+      "parameter": 1,
+      "label": "Pitch"
+    },
+    {
+      "parameter": 2,
+      "label": "Reso"
+    },
+    {
+      "parameter": 13,
+      "label": "Mix"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 4,
+      "label": "Chord"
+    },
+    {
+      "parameter": 3,
+      "label": "Damp"
+    },
+    {
+      "parameter": 5,
+      "label": "Spread"
+    }
+  ],
+  "file32": "VST/combz-arm32.so",
+  "file64": "VST/combz-arm64.so",
+  "description": "Five tuned comb filters side by side for sound design: anything you feed it rings at a chord. An XY pad for pitch and ring time, eleven tunings from unison to clusters, damping, detune, stereo spread, and a Hold switch that lets the chord ring for ever.",
+  "author": "GreasyCratez",
+  "url": "",
+  "license": "MIT"
+}

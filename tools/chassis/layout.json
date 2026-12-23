@@ -1,0 +1,151 @@
+{
+ "name": "Combz",
+ "cells": [
+  {
+   "par": "Pitch",
+   "c": 0,
+   "r": 0,
+   "switch": false,
+   "steps": 0
+  },
+  {
+   "par": "Resonance",
+   "c": 0,
+   "r": 1,
+   "switch": false,
+   "steps": 0
+  },
+  {
+   "par": "Damp",
+   "c": 0,
+   "r": 2,
+   "switch": false,
+   "steps": 0
+  },
+  {
+   "par": "Chord",
+   "c": 0,
+   "r": 3,
+   "switch": false,
+   "steps": 11
+  },
+  {
+   "par": "Spread",
+   "c": 1,
+   "r": 0,
+   "switch": false,
+   "steps": 51
+  },
+  {
+   "par": "Stereo",
+   "c": 1,
+   "r": 1,
+   "switch": false,
+   "steps": 0
+  },
+  {
+   "par": "Tilt",
+   "c": 1,
+   "r": 2,
+   "switch": false,
+   "steps": 0
+  },
+  {
+   "par": "Invert",
+   "c": 1,
+   "r": 3,
+   "switch": true,
+   "steps": 0
+  },
+  {
+   "par": "Input",
+   "c": 2,
+   "r": 0,
+   "switch": false,
+   "steps": 0
+  },
+  {
+   "par": "Slide",
+   "c": 2,
+   "r": 1,
+   "switch": false,
+   "steps": 0
+  },
+  {
+   "par": "Tune",
+   "c": 2,
+   "r": 2,
+   "switch": false,
+   "steps": 0
+  },
+  {
+   "par": "Hold",
+   "c": 2,
+   "r": 3,
+   "switch": true,
+   "steps": 0
+  },
+  {
+   "par": "Wander",
+   "c": 3,
+   "r": 0,
+   "switch": false,
+   "steps": 0
+  },
+  {
+   "par": "Glide",
+   "c": 3,
+   "r": 1,
+   "switch": false,
+   "steps": 0
+  },
+  {
+   "par": "Mix",
+   "c": 3,
+   "r": 2,
+   "switch": false,
+   "steps": 0
+  },
+  {
+   "par": "Level",
+   "c": 3,
+   "r": 3,
+   "switch": false,
+   "steps": 0
+  }
+ ],
+ "colours": [
+  [
+   236,
+   180,
+   70
+  ],
+  [
+   104,
+   152,
+   226
+  ],
+  [
+   232,
+   116,
+   66
+  ]
+ ],
+ "print": [
+  "five tuned combs",
+  "Filter",
+  "a comb: five teeth, each shorter than the one before",
+  "Pitch / Resonance",
+  [
+   "Combs",
+   "Field",
+   "Play"
+  ],
+  {},
+  [
+   "Input",
+   "Tilt",
+   "Tune"
+  ]
+ ]
+}

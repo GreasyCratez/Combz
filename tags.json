@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "combz",
+  "kind": "effect",
+  "style": "filter-eq",
+  "family": "Filter",
+  "tags": [
+    "resonator",
+    "filter",
+    "chords",
+    "drone",
+    "sound-design",
+    "experimental",
+    "morphing",
+    "self-oscillation"
+  ],
+  "clap": [
+    "audio-effect",
+    "filter",
+    "stereo"
+  ],
+  "vst3": "Fx|Filter"
+}
